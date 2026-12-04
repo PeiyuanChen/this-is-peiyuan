@@ -3,7 +3,7 @@ title: 二〇二五
 date: 2025-01-01
 description: 这一年，从中班到大班。春节里文昌海边的风，夏天的尾声里的岭南。烟花、草地、沙滩上奔跑的孩子，和那渐渐远去的光阴。
 slug: '2025'
-cover: IMG01740
+cover: IMG00918
 photos:
 - file: IMG00918
   width: 2000
@@ -278,6 +278,35 @@ photos:
     thumb: 2025/thumb/IMG01482.jpg
     medium: 2025/medium/IMG01482.jpg
     large: 2025/large/IMG01482.jpg
+- file: IMG01550
+  caption: 我相机里，我自己的照片很少。21mm的广角，手持自拍挺合适的，不担心对焦
+  width: 2000
+  height: 1124
+  exif:
+    make: SONY
+    model: ILCE-7RM3
+    lens: E 21mm F2.8
+    f_number: 4.5
+    exposure: 1/250
+    iso: 100
+  urls:
+    thumb: 2025/thumb/IMG01550.jpg
+    medium: 2025/medium/IMG01550.jpg
+    large: 2025/large/IMG01550.jpg
+- file: IMG01585
+  width: 2000
+  height: 1124
+  exif:
+    make: SONY
+    model: ILCE-7RM3
+    lens: E 21mm F2.8
+    f_number: 4
+    exposure: 1/400
+    iso: 100
+  urls:
+    thumb: 2025/thumb/IMG01585.jpg
+    medium: 2025/medium/IMG01585.jpg
+    large: 2025/large/IMG01585.jpg
 - file: IMG01622
   width: 2000
   height: 1334

@@ -65,7 +65,7 @@ Hi，我是陈培源。很少有人找到这里，你来到了，看到了，我
   <li>
     <a href="{{ essay.url | relative_url }}">
       <span class="essay-title">{{ essay.title }}</span>
-      <time datetime="{{ essay.date | date_to_xmlschema }}">{{ essay.date | date: "%Y-%m-%d" }}</time>
+      <time datetime="{{ essay.date | date_to_xmlschema }}">{{ essay.date | date: "%b %Y" }}</time>
     </a>
   </li>
 {% endfor %}
@@ -92,7 +92,7 @@ Hi，我是陈培源。很少有人找到这里，你来到了，看到了，我
       <img class="feed-thumb" src="{{ src }}" alt="" loading="lazy" width="120" height="80">
       <span class="feed-body">
         <span class="feed-title">{{ item.title }}</span>
-        <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%Y-%m-%d" }}</time>
+        <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%b %Y" }}</time>
       </span>
     </a>
   </li>
