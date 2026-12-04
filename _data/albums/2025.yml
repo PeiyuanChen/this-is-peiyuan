@@ -294,6 +294,7 @@ photos:
     medium: 2025/medium/IMG01550.jpg
     large: 2025/large/IMG01550.jpg
 - file: IMG01585
+  caption: 设个10秒拍摄，把相机放在石头上，跑过去，牵着孩子 ‘看镜头，要拍啦’ 咔嚓
   width: 2000
   height: 1124
   exif:

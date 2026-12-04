@@ -14,7 +14,7 @@ description: 陈培源的个人网站：关于生活与思考的文字，以及�
 <input class="bio-radio" type="radio" name="bio-mode" id="bio-default" checked>
 <input class="bio-radio" type="radio" name="bio-mode" id="bio-long">
 <div class="bio-bar">
-  <h1 class="page__title">Bio</h1>
+  <h1 class="page__title">Hi</h1>
   <span class="bio-tabs">
     <label class="bio-tab" for="bio-default">Default</label>
     <label class="bio-tab" for="bio-long">Long</label>
